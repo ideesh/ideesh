@@ -94,12 +94,7 @@ I'm a Full Stack Developer based in Bengaluru, India, with hands-on experience b
 
 ---
 
-## 🎓 Education
 
-**B.E. in Computer Science Engineering** — NMAM Institute of Technology, Udupi `2019 – 2022`
-Visvesvaraya Technological University · CGPA: 7.49/10
-
----
 
 <div align="center">
 
