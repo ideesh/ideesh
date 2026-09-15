@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Ideesh Hoskatta 👋
+# Hey, I'm Ideesh  👋
 
 **Full Stack Developer** · MERN Stack · AWS · GraphQL
 
